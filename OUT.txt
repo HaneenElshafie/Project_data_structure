@@ -1,0 +1,19 @@
+FT	ID	AT	WT	ST
+6	1	1	0	5
+7	2	3	0	4
+8	3	5	0	3
+12	4	7	0	5
+16	5	10	0	6
+22	6	12	0	10
+22	8	18	0	4
+25	7	15	0	10
+28	9	20	0	8
+37	10	25	0	12
+41	12	35	0	6
+48	11	30	0	18
+
+Orders: 12 [Norm:6, Veg:3, VIP:3]
+Cooks: 6 [Norm:3, Veg:2, VIP:1]
+Avg Wait = 0.00, Avg Serv = 7.58
+Auto-promoted: 0
+Late Orders: 0

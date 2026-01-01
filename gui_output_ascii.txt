@@ -1,0 +1,85 @@
+Enter input file name for DEMO (e.g. test.txt): 
+Loading: test.txt
+Loaded 12 events. Starting simulation...
+Time Step: 1
+Time Step: 2
+Time Step: 3
+Time Step: 4
+Time Step: 5
+Time Step: 6
+Time Step: 7
+Time Step: 8
+Time Step: 9
+Time Step: 10
+Time Step: 11
+Time Step: 12
+Time Step: 13
+Time Step: 14
+Time Step: 15
+Time Step: 16
+Time Step: 17
+Time Step: 18
+Time Step: 19
+Time Step: 20
+Time Step: 21
+Time Step: 22
+Time Step: 23
+Time Step: 24
+Time Step: 25
+Time Step: 26
+Time Step: 27
+Time Step: 28
+Time Step: 29
+Time Step: 30
+Time Step: 31
+Time Step: 32
+Time Step: 33
+Time Step: 34
+Time Step: 35
+Time Step: 36
+Time Step: 37
+Time Step: 38
+Time Step: 39
+Time Step: 40
+Time Step: 41
+Time Step: 42
+Time Step: 43
+Time Step: 44
+Time Step: 45
+Time Step: 46
+Time Step: 47
+Time Step: 48
+
+==================== SIMULATION RESULTS ====================
+FT	ID	AT	WT	ST
+6	1	1	0	5
+7	2	3	0	4
+8	3	5	0	3
+12	4	7	0	5
+16	5	10	0	6
+22	6	12	0	10
+22	8	18	0	4
+25	7	15	0	10
+28	9	20	0	8
+37	10	25	0	12
+41	12	35	0	6
+48	11	30	0	18
+
+==================== STATISTICS ====================
+Orders: 12 [Norm:6, Veg:3, VIP:3]
+Cooks: 6 [Norm:3, Veg:2, VIP:1]
+Avg Wait = 0.00, Avg Serv = 7.58
+Auto-promoted: 0
+Late Orders: 0
+
+==================== COOK STATISTICS ====================
+Cook N1: Orders [Norm:3, Veg:0, VIP:0], Busy: 19, Idle: 28, Break/Injury: 0, Utilization: 40.4%
+Cook N2: Orders [Norm:3, Veg:0, VIP:0], Busy: 26, Idle: 21, Break/Injury: 0, Utilization: 55.3%
+Cook N3: Orders [Norm:0, Veg:0, VIP:0], Busy: 0, Idle: 47, Break/Injury: 0, Utilization: 0.0%
+Cook G1: Orders [Norm:0, Veg:3, VIP:0], Busy: 33, Idle: 14, Break/Injury: 0, Utilization: 70.2%
+Cook G2: Orders [Norm:0, Veg:0, VIP:0], Busy: 0, Idle: 47, Break/Injury: 0, Utilization: 0.0%
+Cook V1: Orders [Norm:0, Veg:0, VIP:3], Busy: 13, Idle: 34, Break/Injury: 0, Utilization: 27.7%
+============================================================
+
+Simulation completed successfully!
+Simulation Finished Successfully!
